@@ -1,0 +1,15 @@
+# python files
+*__pycache__/*
+
+# personal files
+project_log.md
+
+# docs (all for now)
+docs/*
+
+# data (ignore all for now)
+data/parameter_configs/*
+data/raw_physicell_output/*
+
+# computer files
+.DS_Store
